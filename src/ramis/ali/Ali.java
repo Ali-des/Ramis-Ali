@@ -1,4 +1,4 @@
-package ramis;
+package ramis.ali;
 
 public class Ali {
     public static void main(String[] args) {
